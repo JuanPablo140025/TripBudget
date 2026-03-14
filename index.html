@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>TripBudget</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1 class="titulo">✈ Planificador de Presupuesto de Viaje</h1>
+
+<div class="contenedor">
+
+<form id="tripForm">
+
+<label>Destino</label>
+<input type="text" id="destino">
+
+<label>Días de viaje</label>
+<input type="number" id="dias">
+
+<label>Presupuesto disponible</label>
+<input type="number" id="presupuesto">
+
+<label>Costo de transporte</label>
+<input type="number" id="transporte">
+
+<label>Alojamiento por noche</label>
+<input type="number" id="alojamiento">
+
+<label>Comida diaria</label>
+<input type="number" id="comida">
+
+<label>Actividades diarias</label>
+<input type="number" id="actividades">
+
+<button type="submit">Calcular Viaje</button>
+
+</form>
+
+<p id="mensaje" class="error"></p>
+
+</div>
+
+<div id="resultado" class="tarjeta"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

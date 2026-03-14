@@ -1,0 +1,85 @@
+body{
+background: radial-gradient(circle, #0f0f2d, #020210);
+font-family: "Courier New", monospace;
+color:#00fff7;
+text-align:center;
+margin:0;
+padding:0;
+}
+
+.titulo{
+margin-top:30px;
+font-size:38px;
+text-shadow:0 0 15px #00fff7;
+}
+
+.contenedor{
+width:350px;
+margin:30px auto;
+padding:25px;
+background:#111133;
+border:3px solid #00fff7;
+box-shadow:0 0 20px #00fff7;
+border-radius:10px;
+}
+
+label{
+display:block;
+margin-top:12px;
+}
+
+input{
+width:90%;
+padding:8px;
+margin-top:5px;
+background:#000014;
+border:2px solid #00fff7;
+color:#00fff7;
+}
+
+button{
+margin-top:20px;
+padding:10px;
+width:100%;
+background:#ff008c;
+border:none;
+color:white;
+font-size:16px;
+cursor:pointer;
+box-shadow:0 0 10px #ff008c;
+}
+
+button:hover{
+background:#ff4db3;
+}
+
+.error{
+color:#ff4d4d;
+text-align:center;
+margin-top:10px;
+font-weight:bold;
+}
+
+.exito{
+color:#00ff9d;
+text-align:center;
+margin-top:10px;
+font-weight:bold;
+}
+
+.tarjeta{
+margin-top:30px;
+padding:20px;
+width:350px;
+margin-left:auto;
+margin-right:auto;
+background:#111133;
+border:3px solid #ff008c;
+box-shadow:0 0 20px #ff008c;
+border-radius:10px;
+color:white;
+}
+
+.tarjeta h2{
+color:#00fff7;
+}
